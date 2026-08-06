@@ -1,0 +1,248 @@
+{
+  "dataset_name": "Clinical Decision Support Dataset",
+  "domain": "healthcare",
+  "version": "1.0.0",
+  "created": "2026-08-06T20:18:03.118706+00:00",
+  "total_records": 3000,
+  "formats": [
+    "json",
+    "csv",
+    "parquet"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "price_usd": 100.0,
+  "academic_free": true,
+  "fields": [
+    {
+      "name": "id",
+      "type": "categorical",
+      "description": "Id",
+      "example": "CLIN-000001",
+      "nullable": false
+    },
+    {
+      "name": "condition",
+      "type": "categorical",
+      "description": "Condition",
+      "example": "asthma",
+      "nullable": false
+    },
+    {
+      "name": "age",
+      "type": "integer",
+      "description": "Age",
+      "example": 44,
+      "nullable": false
+    },
+    {
+      "name": "gender",
+      "type": "categorical",
+      "description": "Gender",
+      "example": "male",
+      "nullable": false
+    },
+    {
+      "name": "symptoms",
+      "type": "array",
+      "description": "Symptoms",
+      "example": [
+        "shortness_of_breath",
+        "chest_tightness",
+        "coughing",
+        "wheezing"
+      ],
+      "nullable": false
+    },
+    {
+      "name": "vital_signs",
+      "type": "object",
+      "description": "Vital Signs",
+      "example": {
+        "systolic_bp": 133,
+        "diastolic_bp": 77,
+        "heart_rate": 90,
+        "temperature_c": 36.8,
+        "respiratory_rate": 20,
+        "oxygen_saturation": 92
+      },
+      "nullable": false
+    },
+    {
+      "name": "lab_results",
+      "type": "object",
+      "description": "Lab Results",
+      "example": {
+        "glucose_mg_dl": 236,
+        "hba1c_percent": 11.8,
+        "cholesterol_mg_dl": 272,
+        "ldl_mg_dl": 118,
+        "hdl_mg_dl": 90,
+        "triglycerides_mg_dl": 342,
+        "creatinine_mg_dl": 0.63,
+        "egfr_ml_min": 60
+      },
+      "nullable": false
+    },
+    {
+      "name": "prescribed_medications",
+      "type": "array",
+      "description": "Prescribed Medications",
+      "example": [
+        "prednisone",
+        "albuterol"
+      ],
+      "nullable": false
+    },
+    {
+      "name": "diagnosis_confidence",
+      "type": "float",
+      "description": "Diagnosis Confidence",
+      "example": 0.67,
+      "nullable": false
+    },
+    {
+      "name": "follow_up_required",
+      "type": "boolean",
+      "description": "Follow Up Required",
+      "example": false,
+      "nullable": false
+    },
+    {
+      "name": "severity",
+      "type": "categorical",
+      "description": "Severity",
+      "example": "severe",
+      "nullable": false
+    },
+    {
+      "name": "comorbidities",
+      "type": "array",
+      "description": "Comorbidities",
+      "example": [],
+      "nullable": false
+    },
+    {
+      "name": "allergies",
+      "type": "array",
+      "description": "Allergies",
+      "example": [
+        "sulfa"
+      ],
+      "nullable": false
+    },
+    {
+      "name": "timestamp",
+      "type": "categorical",
+      "description": "Timestamp",
+      "example": "2026-08-06T20:18:02.141033+00:00",
+      "nullable": false
+    },
+    {
+      "name": "data_source",
+      "type": "categorical",
+      "description": "Data Source",
+      "example": "synthetic_clinical_scenario",
+      "nullable": false
+    },
+    {
+      "name": "is_synthetic",
+      "type": "boolean",
+      "description": "Is Synthetic",
+      "example": true,
+      "nullable": false
+    },
+    {
+      "name": "disclaimer",
+      "type": "string",
+      "description": "Disclaimer",
+      "example": "This is synthetic data for AI training only. Not for clinical use.",
+      "nullable": false
+    }
+  ],
+  "statistics": {
+    "total": 3000,
+    "id_distribution": {
+      "CLIN-000001": 1,
+      "CLIN-000002": 1,
+      "CLIN-000003": 1,
+      "CLIN-000004": 1,
+      "CLIN-000005": 1,
+      "CLIN-000006": 1,
+      "CLIN-000007": 1,
+      "CLIN-000008": 1,
+      "CLIN-000009": 1,
+      "CLIN-000010": 1,
+      "CLIN-000011": 1,
+      "CLIN-000012": 1,
+      "CLIN-000013": 1,
+      "CLIN-000014": 1,
+      "CLIN-000015": 1,
+      "CLIN-000016": 1,
+      "CLIN-000017": 1,
+      "CLIN-000018": 1,
+      "CLIN-000019": 1,
+      "CLIN-000020": 1
+    },
+    "condition_distribution": {
+      "osteoporosis": 148,
+      "hypertension": 148,
+      "heart_disease": 147,
+      "arthritis": 147,
+      "anxiety": 146,
+      "liver_disease": 145,
+      "cancer_lung": 143,
+      "epilepsy": 143,
+      "copd": 143,
+      "stroke": 139,
+      "cancer_breast": 138,
+      "diabetes_type2": 137,
+      "cancer_colorectal": 135,
+      "depression": 134,
+      "migraine": 134,
+      "parkinsons": 132,
+      "obesity": 131,
+      "cancer_prostate": 125,
+      "alzheimers": 125,
+      "sleep_apnea": 124
+    },
+    "gender_distribution": {
+      "female": 1059,
+      "male": 1019,
+      "other": 922
+    },
+    "severity_distribution": {
+      "moderate": 804,
+      "critical": 757,
+      "mild": 730,
+      "severe": 709
+    },
+    "timestamp_distribution": {
+      "2026-08-06T20:18:02.175040+00:00": 59,
+      "2026-08-06T20:18:02.199561+00:00": 42,
+      "2026-08-06T20:18:02.201561+00:00": 42,
+      "2026-08-06T20:18:02.205561+00:00": 42,
+      "2026-08-06T20:18:02.189561+00:00": 41,
+      "2026-08-06T20:18:02.192561+00:00": 41,
+      "2026-08-06T20:18:02.197562+00:00": 41,
+      "2026-08-06T20:18:02.207561+00:00": 41,
+      "2026-08-06T20:18:02.208561+00:00": 41,
+      "2026-08-06T20:18:02.209566+00:00": 41,
+      "2026-08-06T20:18:02.210564+00:00": 41,
+      "2026-08-06T20:18:02.214564+00:00": 41,
+      "2026-08-06T20:18:02.215560+00:00": 41,
+      "2026-08-06T20:18:02.217561+00:00": 41,
+      "2026-08-06T20:18:02.149033+00:00": 40,
+      "2026-08-06T20:18:02.153033+00:00": 40,
+      "2026-08-06T20:18:02.155034+00:00": 40,
+      "2026-08-06T20:18:02.163040+00:00": 40,
+      "2026-08-06T20:18:02.171040+00:00": 40,
+      "2026-08-06T20:18:02.176553+00:00": 40
+    },
+    "data_source_distribution": {
+      "synthetic_clinical_scenario": 3000
+    },
+    "disclaimer_distribution": {
+      "This is synthetic data for AI training only. Not for clinical use.": 3000
+    }
+  }
+}
