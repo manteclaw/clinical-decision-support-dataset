@@ -1,0 +1,923 @@
+[
+  {
+    "id": "CLIN-000001",
+    "condition": "asthma",
+    "age": 44,
+    "gender": "male",
+    "symptoms": [
+      "shortness_of_breath",
+      "chest_tightness",
+      "coughing",
+      "wheezing"
+    ],
+    "vital_signs": {
+      "systolic_bp": 133,
+      "diastolic_bp": 77,
+      "heart_rate": 90,
+      "temperature_c": 36.8,
+      "respiratory_rate": 20,
+      "oxygen_saturation": 92
+    },
+    "lab_results": {
+      "glucose_mg_dl": 236,
+      "hba1c_percent": 11.8,
+      "cholesterol_mg_dl": 272,
+      "ldl_mg_dl": 118,
+      "hdl_mg_dl": 90,
+      "triglycerides_mg_dl": 342,
+      "creatinine_mg_dl": 0.63,
+      "egfr_ml_min": 60
+    },
+    "prescribed_medications": [
+      "prednisone",
+      "albuterol"
+    ],
+    "diagnosis_confidence": 0.67,
+    "follow_up_required": false,
+    "severity": "severe",
+    "comorbidities": [],
+    "allergies": [
+      "sulfa"
+    ],
+    "timestamp": "2026-08-06T20:18:02.141033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  },
+  {
+    "id": "CLIN-000002",
+    "condition": "obesity",
+    "age": 53,
+    "gender": "female",
+    "symptoms": [
+      "symptom_b",
+      "symptom_a",
+      "symptom_c"
+    ],
+    "vital_signs": {
+      "systolic_bp": 106,
+      "diastolic_bp": 70,
+      "heart_rate": 82,
+      "temperature_c": 36.5,
+      "respiratory_rate": 12,
+      "oxygen_saturation": 86
+    },
+    "lab_results": {
+      "glucose_mg_dl": 192,
+      "hba1c_percent": 6.6,
+      "cholesterol_mg_dl": 232,
+      "ldl_mg_dl": 78,
+      "hdl_mg_dl": 51,
+      "triglycerides_mg_dl": 323,
+      "creatinine_mg_dl": 1.92,
+      "egfr_ml_min": 105
+    },
+    "prescribed_medications": [
+      "medication_a",
+      "medication_b"
+    ],
+    "diagnosis_confidence": 0.84,
+    "follow_up_required": true,
+    "severity": "mild",
+    "comorbidities": [
+      "depression",
+      "cancer_lung"
+    ],
+    "allergies": [
+      "none",
+      "sulfa"
+    ],
+    "timestamp": "2026-08-06T20:18:02.141033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  },
+  {
+    "id": "CLIN-000003",
+    "condition": "depression",
+    "age": 37,
+    "gender": "male",
+    "symptoms": [
+      "low_mood",
+      "sleep_disturbance",
+      "appetite_change",
+      "hopelessness"
+    ],
+    "vital_signs": {
+      "systolic_bp": 175,
+      "diastolic_bp": 96,
+      "heart_rate": 93,
+      "temperature_c": 39.0,
+      "respiratory_rate": 15,
+      "oxygen_saturation": 87
+    },
+    "lab_results": {
+      "glucose_mg_dl": 135,
+      "hba1c_percent": 5.1,
+      "cholesterol_mg_dl": 292,
+      "ldl_mg_dl": 144,
+      "hdl_mg_dl": 51,
+      "triglycerides_mg_dl": 273,
+      "creatinine_mg_dl": 1.94,
+      "egfr_ml_min": 53
+    },
+    "prescribed_medications": [
+      "venlafaxine",
+      "sertraline"
+    ],
+    "diagnosis_confidence": 0.78,
+    "follow_up_required": true,
+    "severity": "moderate",
+    "comorbidities": [
+      "asthma"
+    ],
+    "allergies": [
+      "latex",
+      "none"
+    ],
+    "timestamp": "2026-08-06T20:18:02.141033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  },
+  {
+    "id": "CLIN-000004",
+    "condition": "sleep_apnea",
+    "age": 40,
+    "gender": "female",
+    "symptoms": [
+      "symptom_b",
+      "symptom_c"
+    ],
+    "vital_signs": {
+      "systolic_bp": 149,
+      "diastolic_bp": 91,
+      "heart_rate": 118,
+      "temperature_c": 38.7,
+      "respiratory_rate": 14,
+      "oxygen_saturation": 85
+    },
+    "lab_results": {
+      "glucose_mg_dl": 87,
+      "hba1c_percent": 11.1,
+      "cholesterol_mg_dl": 194,
+      "ldl_mg_dl": 140,
+      "hdl_mg_dl": 33,
+      "triglycerides_mg_dl": 164,
+      "creatinine_mg_dl": 1.15,
+      "egfr_ml_min": 45
+    },
+    "prescribed_medications": [
+      "medication_b",
+      "medication_a"
+    ],
+    "diagnosis_confidence": 0.88,
+    "follow_up_required": true,
+    "severity": "moderate",
+    "comorbidities": [
+      "heart_disease",
+      "cancer_colorectal"
+    ],
+    "allergies": [
+      "none"
+    ],
+    "timestamp": "2026-08-06T20:18:02.141033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  },
+  {
+    "id": "CLIN-000005",
+    "condition": "osteoporosis",
+    "age": 57,
+    "gender": "male",
+    "symptoms": [
+      "symptom_a",
+      "symptom_b",
+      "symptom_c"
+    ],
+    "vital_signs": {
+      "systolic_bp": 90,
+      "diastolic_bp": 77,
+      "heart_rate": 70,
+      "temperature_c": 38.9,
+      "respiratory_rate": 26,
+      "oxygen_saturation": 94
+    },
+    "lab_results": {
+      "glucose_mg_dl": 190,
+      "hba1c_percent": 11.2,
+      "cholesterol_mg_dl": 287,
+      "ldl_mg_dl": 173,
+      "hdl_mg_dl": 56,
+      "triglycerides_mg_dl": 146,
+      "creatinine_mg_dl": 2.38,
+      "egfr_ml_min": 61
+    },
+    "prescribed_medications": [
+      "medication_b",
+      "medication_a"
+    ],
+    "diagnosis_confidence": 0.73,
+    "follow_up_required": false,
+    "severity": "mild",
+    "comorbidities": [
+      "kidney_disease"
+    ],
+    "allergies": [
+      "none"
+    ],
+    "timestamp": "2026-08-06T20:18:02.142033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  },
+  {
+    "id": "CLIN-000006",
+    "condition": "heart_disease",
+    "age": 46,
+    "gender": "female",
+    "symptoms": [
+      "fatigue",
+      "edema"
+    ],
+    "vital_signs": {
+      "systolic_bp": 96,
+      "diastolic_bp": 79,
+      "heart_rate": 114,
+      "temperature_c": 38.5,
+      "respiratory_rate": 23,
+      "oxygen_saturation": 99
+    },
+    "lab_results": {
+      "glucose_mg_dl": 242,
+      "hba1c_percent": 9.0,
+      "cholesterol_mg_dl": 171,
+      "ldl_mg_dl": 97,
+      "hdl_mg_dl": 36,
+      "triglycerides_mg_dl": 342,
+      "creatinine_mg_dl": 1.12,
+      "egfr_ml_min": 41
+    },
+    "prescribed_medications": [
+      "clopidogrel",
+      "aspirin"
+    ],
+    "diagnosis_confidence": 0.87,
+    "follow_up_required": false,
+    "severity": "severe",
+    "comorbidities": [],
+    "allergies": [
+      "sulfa",
+      "penicillin"
+    ],
+    "timestamp": "2026-08-06T20:18:02.142033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  },
+  {
+    "id": "CLIN-000007",
+    "condition": "liver_disease",
+    "age": 43,
+    "gender": "female",
+    "symptoms": [
+      "symptom_c",
+      "symptom_a",
+      "symptom_b"
+    ],
+    "vital_signs": {
+      "systolic_bp": 105,
+      "diastolic_bp": 72,
+      "heart_rate": 96,
+      "temperature_c": 38.0,
+      "respiratory_rate": 30,
+      "oxygen_saturation": 85
+    },
+    "lab_results": {
+      "glucose_mg_dl": 92,
+      "hba1c_percent": 5.6,
+      "cholesterol_mg_dl": 271,
+      "ldl_mg_dl": 98,
+      "hdl_mg_dl": 86,
+      "triglycerides_mg_dl": 327,
+      "creatinine_mg_dl": 1.98,
+      "egfr_ml_min": 70
+    },
+    "prescribed_medications": [
+      "medication_b",
+      "medication_a"
+    ],
+    "diagnosis_confidence": 0.82,
+    "follow_up_required": false,
+    "severity": "mild",
+    "comorbidities": [
+      "epilepsy"
+    ],
+    "allergies": [
+      "sulfa",
+      "none"
+    ],
+    "timestamp": "2026-08-06T20:18:02.142033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  },
+  {
+    "id": "CLIN-000008",
+    "condition": "cancer_colorectal",
+    "age": 57,
+    "gender": "male",
+    "symptoms": [
+      "symptom_b",
+      "symptom_a",
+      "symptom_c"
+    ],
+    "vital_signs": {
+      "systolic_bp": 167,
+      "diastolic_bp": 67,
+      "heart_rate": 118,
+      "temperature_c": 39.3,
+      "respiratory_rate": 29,
+      "oxygen_saturation": 97
+    },
+    "lab_results": {
+      "glucose_mg_dl": 200,
+      "hba1c_percent": 9.1,
+      "cholesterol_mg_dl": 293,
+      "ldl_mg_dl": 82,
+      "hdl_mg_dl": 64,
+      "triglycerides_mg_dl": 213,
+      "creatinine_mg_dl": 1.39,
+      "egfr_ml_min": 80
+    },
+    "prescribed_medications": [
+      "medication_a",
+      "medication_b"
+    ],
+    "diagnosis_confidence": 0.88,
+    "follow_up_required": true,
+    "severity": "mild",
+    "comorbidities": [
+      "sleep_apnea",
+      "depression"
+    ],
+    "allergies": [
+      "penicillin"
+    ],
+    "timestamp": "2026-08-06T20:18:02.142033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  },
+  {
+    "id": "CLIN-000009",
+    "condition": "obesity",
+    "age": 51,
+    "gender": "other",
+    "symptoms": [
+      "symptom_a",
+      "symptom_b",
+      "symptom_c"
+    ],
+    "vital_signs": {
+      "systolic_bp": 103,
+      "diastolic_bp": 74,
+      "heart_rate": 57,
+      "temperature_c": 36.7,
+      "respiratory_rate": 23,
+      "oxygen_saturation": 93
+    },
+    "lab_results": {
+      "glucose_mg_dl": 104,
+      "hba1c_percent": 8.6,
+      "cholesterol_mg_dl": 250,
+      "ldl_mg_dl": 109,
+      "hdl_mg_dl": 69,
+      "triglycerides_mg_dl": 103,
+      "creatinine_mg_dl": 1.72,
+      "egfr_ml_min": 98
+    },
+    "prescribed_medications": [
+      "medication_b",
+      "medication_a"
+    ],
+    "diagnosis_confidence": 0.88,
+    "follow_up_required": true,
+    "severity": "critical",
+    "comorbidities": [
+      "migraine",
+      "kidney_disease"
+    ],
+    "allergies": [
+      "penicillin"
+    ],
+    "timestamp": "2026-08-06T20:18:02.142033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  },
+  {
+    "id": "CLIN-000010",
+    "condition": "migraine",
+    "age": 34,
+    "gender": "female",
+    "symptoms": [
+      "symptom_b",
+      "symptom_a"
+    ],
+    "vital_signs": {
+      "systolic_bp": 109,
+      "diastolic_bp": 67,
+      "heart_rate": 88,
+      "temperature_c": 39.3,
+      "respiratory_rate": 24,
+      "oxygen_saturation": 86
+    },
+    "lab_results": {
+      "glucose_mg_dl": 162,
+      "hba1c_percent": 7.4,
+      "cholesterol_mg_dl": 189,
+      "ldl_mg_dl": 192,
+      "hdl_mg_dl": 65,
+      "triglycerides_mg_dl": 115,
+      "creatinine_mg_dl": 1.37,
+      "egfr_ml_min": 45
+    },
+    "prescribed_medications": [
+      "medication_a",
+      "medication_b"
+    ],
+    "diagnosis_confidence": 0.82,
+    "follow_up_required": false,
+    "severity": "moderate",
+    "comorbidities": [],
+    "allergies": [
+      "none"
+    ],
+    "timestamp": "2026-08-06T20:18:02.142033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  },
+  {
+    "id": "CLIN-000011",
+    "condition": "arthritis",
+    "age": 59,
+    "gender": "male",
+    "symptoms": [
+      "symptom_a",
+      "symptom_b",
+      "symptom_c"
+    ],
+    "vital_signs": {
+      "systolic_bp": 133,
+      "diastolic_bp": 87,
+      "heart_rate": 117,
+      "temperature_c": 37.2,
+      "respiratory_rate": 21,
+      "oxygen_saturation": 89
+    },
+    "lab_results": {
+      "glucose_mg_dl": 91,
+      "hba1c_percent": 4.4,
+      "cholesterol_mg_dl": 195,
+      "ldl_mg_dl": 190,
+      "hdl_mg_dl": 81,
+      "triglycerides_mg_dl": 387,
+      "creatinine_mg_dl": 2.19,
+      "egfr_ml_min": 52
+    },
+    "prescribed_medications": [
+      "medication_b",
+      "medication_a"
+    ],
+    "diagnosis_confidence": 0.61,
+    "follow_up_required": true,
+    "severity": "moderate",
+    "comorbidities": [
+      "heart_disease"
+    ],
+    "allergies": [
+      "none"
+    ],
+    "timestamp": "2026-08-06T20:18:02.142033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  },
+  {
+    "id": "CLIN-000012",
+    "condition": "obesity",
+    "age": 26,
+    "gender": "male",
+    "symptoms": [
+      "symptom_b",
+      "symptom_a",
+      "symptom_c"
+    ],
+    "vital_signs": {
+      "systolic_bp": 163,
+      "diastolic_bp": 72,
+      "heart_rate": 91,
+      "temperature_c": 37.8,
+      "respiratory_rate": 21,
+      "oxygen_saturation": 96
+    },
+    "lab_results": {
+      "glucose_mg_dl": 252,
+      "hba1c_percent": 12.0,
+      "cholesterol_mg_dl": 235,
+      "ldl_mg_dl": 130,
+      "hdl_mg_dl": 42,
+      "triglycerides_mg_dl": 353,
+      "creatinine_mg_dl": 0.97,
+      "egfr_ml_min": 94
+    },
+    "prescribed_medications": [
+      "medication_b",
+      "medication_a"
+    ],
+    "diagnosis_confidence": 0.82,
+    "follow_up_required": true,
+    "severity": "severe",
+    "comorbidities": [
+      "arthritis"
+    ],
+    "allergies": [
+      "penicillin"
+    ],
+    "timestamp": "2026-08-06T20:18:02.142033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  },
+  {
+    "id": "CLIN-000013",
+    "condition": "cancer_prostate",
+    "age": 35,
+    "gender": "female",
+    "symptoms": [
+      "symptom_c",
+      "symptom_b",
+      "symptom_a"
+    ],
+    "vital_signs": {
+      "systolic_bp": 119,
+      "diastolic_bp": 109,
+      "heart_rate": 53,
+      "temperature_c": 38.5,
+      "respiratory_rate": 27,
+      "oxygen_saturation": 88
+    },
+    "lab_results": {
+      "glucose_mg_dl": 158,
+      "hba1c_percent": 8.4,
+      "cholesterol_mg_dl": 259,
+      "ldl_mg_dl": 120,
+      "hdl_mg_dl": 87,
+      "triglycerides_mg_dl": 148,
+      "creatinine_mg_dl": 0.69,
+      "egfr_ml_min": 39
+    },
+    "prescribed_medications": [
+      "medication_b",
+      "medication_a"
+    ],
+    "diagnosis_confidence": 0.89,
+    "follow_up_required": false,
+    "severity": "mild",
+    "comorbidities": [],
+    "allergies": [
+      "sulfa",
+      "penicillin"
+    ],
+    "timestamp": "2026-08-06T20:18:02.142033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  },
+  {
+    "id": "CLIN-000014",
+    "condition": "obesity",
+    "age": 58,
+    "gender": "male",
+    "symptoms": [
+      "symptom_c",
+      "symptom_b"
+    ],
+    "vital_signs": {
+      "systolic_bp": 140,
+      "diastolic_bp": 79,
+      "heart_rate": 63,
+      "temperature_c": 38.4,
+      "respiratory_rate": 16,
+      "oxygen_saturation": 100
+    },
+    "lab_results": {
+      "glucose_mg_dl": 101,
+      "hba1c_percent": 6.9,
+      "cholesterol_mg_dl": 236,
+      "ldl_mg_dl": 183,
+      "hdl_mg_dl": 64,
+      "triglycerides_mg_dl": 130,
+      "creatinine_mg_dl": 2.46,
+      "egfr_ml_min": 77
+    },
+    "prescribed_medications": [
+      "medication_b",
+      "medication_a"
+    ],
+    "diagnosis_confidence": 0.63,
+    "follow_up_required": true,
+    "severity": "mild",
+    "comorbidities": [],
+    "allergies": [
+      "penicillin",
+      "sulfa"
+    ],
+    "timestamp": "2026-08-06T20:18:02.142033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  },
+  {
+    "id": "CLIN-000015",
+    "condition": "parkinsons",
+    "age": 66,
+    "gender": "other",
+    "symptoms": [
+      "symptom_b",
+      "symptom_c",
+      "symptom_a"
+    ],
+    "vital_signs": {
+      "systolic_bp": 150,
+      "diastolic_bp": 92,
+      "heart_rate": 117,
+      "temperature_c": 39.2,
+      "respiratory_rate": 28,
+      "oxygen_saturation": 93
+    },
+    "lab_results": {
+      "glucose_mg_dl": 128,
+      "hba1c_percent": 6.5,
+      "cholesterol_mg_dl": 181,
+      "ldl_mg_dl": 71,
+      "hdl_mg_dl": 71,
+      "triglycerides_mg_dl": 132,
+      "creatinine_mg_dl": 0.83,
+      "egfr_ml_min": 77
+    },
+    "prescribed_medications": [
+      "medication_a",
+      "medication_b"
+    ],
+    "diagnosis_confidence": 0.61,
+    "follow_up_required": false,
+    "severity": "moderate",
+    "comorbidities": [
+      "anxiety",
+      "obesity"
+    ],
+    "allergies": [
+      "none"
+    ],
+    "timestamp": "2026-08-06T20:18:02.142033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  },
+  {
+    "id": "CLIN-000016",
+    "condition": "depression",
+    "age": 63,
+    "gender": "male",
+    "symptoms": [
+      "sleep_disturbance",
+      "fatigue",
+      "hopelessness",
+      "low_mood"
+    ],
+    "vital_signs": {
+      "systolic_bp": 147,
+      "diastolic_bp": 103,
+      "heart_rate": 109,
+      "temperature_c": 36.3,
+      "respiratory_rate": 24,
+      "oxygen_saturation": 88
+    },
+    "lab_results": {
+      "glucose_mg_dl": 197,
+      "hba1c_percent": 6.1,
+      "cholesterol_mg_dl": 220,
+      "ldl_mg_dl": 116,
+      "hdl_mg_dl": 41,
+      "triglycerides_mg_dl": 128,
+      "creatinine_mg_dl": 0.92,
+      "egfr_ml_min": 116
+    },
+    "prescribed_medications": [
+      "sertraline",
+      "fluoxetine"
+    ],
+    "diagnosis_confidence": 0.66,
+    "follow_up_required": false,
+    "severity": "severe",
+    "comorbidities": [],
+    "allergies": [
+      "none"
+    ],
+    "timestamp": "2026-08-06T20:18:02.142033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  },
+  {
+    "id": "CLIN-000017",
+    "condition": "alzheimers",
+    "age": 62,
+    "gender": "male",
+    "symptoms": [
+      "symptom_a",
+      "symptom_c"
+    ],
+    "vital_signs": {
+      "systolic_bp": 112,
+      "diastolic_bp": 92,
+      "heart_rate": 87,
+      "temperature_c": 39.4,
+      "respiratory_rate": 30,
+      "oxygen_saturation": 90
+    },
+    "lab_results": {
+      "glucose_mg_dl": 198,
+      "hba1c_percent": 9.9,
+      "cholesterol_mg_dl": 209,
+      "ldl_mg_dl": 86,
+      "hdl_mg_dl": 33,
+      "triglycerides_mg_dl": 206,
+      "creatinine_mg_dl": 2.11,
+      "egfr_ml_min": 98
+    },
+    "prescribed_medications": [
+      "medication_a",
+      "medication_b"
+    ],
+    "diagnosis_confidence": 0.69,
+    "follow_up_required": false,
+    "severity": "severe",
+    "comorbidities": [],
+    "allergies": [
+      "none",
+      "sulfa"
+    ],
+    "timestamp": "2026-08-06T20:18:02.142033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  },
+  {
+    "id": "CLIN-000018",
+    "condition": "liver_disease",
+    "age": 65,
+    "gender": "male",
+    "symptoms": [
+      "symptom_b",
+      "symptom_a",
+      "symptom_c"
+    ],
+    "vital_signs": {
+      "systolic_bp": 145,
+      "diastolic_bp": 68,
+      "heart_rate": 118,
+      "temperature_c": 37.8,
+      "respiratory_rate": 15,
+      "oxygen_saturation": 98
+    },
+    "lab_results": {
+      "glucose_mg_dl": 160,
+      "hba1c_percent": 5.6,
+      "cholesterol_mg_dl": 173,
+      "ldl_mg_dl": 91,
+      "hdl_mg_dl": 65,
+      "triglycerides_mg_dl": 63,
+      "creatinine_mg_dl": 1.88,
+      "egfr_ml_min": 88
+    },
+    "prescribed_medications": [
+      "medication_b",
+      "medication_a"
+    ],
+    "diagnosis_confidence": 0.63,
+    "follow_up_required": true,
+    "severity": "critical",
+    "comorbidities": [
+      "diabetes_type2",
+      "liver_disease"
+    ],
+    "allergies": [
+      "penicillin",
+      "sulfa"
+    ],
+    "timestamp": "2026-08-06T20:18:02.142033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  },
+  {
+    "id": "CLIN-000019",
+    "condition": "depression",
+    "age": 25,
+    "gender": "female",
+    "symptoms": [
+      "fatigue",
+      "hopelessness",
+      "sleep_disturbance",
+      "low_mood",
+      "appetite_change"
+    ],
+    "vital_signs": {
+      "systolic_bp": 136,
+      "diastolic_bp": 78,
+      "heart_rate": 58,
+      "temperature_c": 39.2,
+      "respiratory_rate": 14,
+      "oxygen_saturation": 88
+    },
+    "lab_results": {
+      "glucose_mg_dl": 268,
+      "hba1c_percent": 11.6,
+      "cholesterol_mg_dl": 230,
+      "ldl_mg_dl": 137,
+      "hdl_mg_dl": 70,
+      "triglycerides_mg_dl": 143,
+      "creatinine_mg_dl": 2.32,
+      "egfr_ml_min": 118
+    },
+    "prescribed_medications": [
+      "bupropion",
+      "venlafaxine"
+    ],
+    "diagnosis_confidence": 0.67,
+    "follow_up_required": false,
+    "severity": "mild",
+    "comorbidities": [
+      "cancer_breast"
+    ],
+    "allergies": [
+      "penicillin"
+    ],
+    "timestamp": "2026-08-06T20:18:02.142033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  },
+  {
+    "id": "CLIN-000020",
+    "condition": "anxiety",
+    "age": 35,
+    "gender": "other",
+    "symptoms": [
+      "symptom_a",
+      "symptom_c",
+      "symptom_b"
+    ],
+    "vital_signs": {
+      "systolic_bp": 120,
+      "diastolic_bp": 71,
+      "heart_rate": 108,
+      "temperature_c": 36.9,
+      "respiratory_rate": 15,
+      "oxygen_saturation": 100
+    },
+    "lab_results": {
+      "glucose_mg_dl": 201,
+      "hba1c_percent": 6.1,
+      "cholesterol_mg_dl": 218,
+      "ldl_mg_dl": 167,
+      "hdl_mg_dl": 64,
+      "triglycerides_mg_dl": 398,
+      "creatinine_mg_dl": 0.85,
+      "egfr_ml_min": 113
+    },
+    "prescribed_medications": [
+      "medication_b",
+      "medication_a"
+    ],
+    "diagnosis_confidence": 0.65,
+    "follow_up_required": false,
+    "severity": "moderate",
+    "comorbidities": [
+      "liver_disease"
+    ],
+    "allergies": [
+      "penicillin",
+      "latex"
+    ],
+    "timestamp": "2026-08-06T20:18:02.142033+00:00",
+    "data_source": "synthetic_clinical_scenario",
+    "is_synthetic": true,
+    "disclaimer": "This is synthetic data for AI training only. Not for clinical use."
+  }
+]
